@@ -1,0 +1,17 @@
+{
+  "name": "MathMentor AI",
+  "short_name": "MathMentor",
+  "description": "An adaptive, AI-powered mathematics tutor for Grades 9-12 that focuses on deep conceptual understanding, Socratic guidance, and real-life examples.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#10b981",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/512/brain.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MathMentor AI",
+  "description": "An adaptive, AI-powered mathematics tutor for Grades 9-12 that focuses on deep conceptual understanding, Socratic guidance, and real-life examples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
